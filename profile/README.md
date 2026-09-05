@@ -7,8 +7,8 @@
 ## Acknowledgments
 
 **Contributors:**
-- Member: [Huỳnh Chí Hên](https://github.com/LuckiPhoenix) - 23520455 
-- Member: [Nguyễn Cao Vũ Phan](https://github.com/vuphan525) - 23521137 
+- Member: [Huỳnh Chí Hên](https://github.com/Luckisagu) - 23520455 
+- Member: [Nguyễn Cao Vũ Phan](https://github.com/nguyencaovuphan) - 23521137 
 
 **Institution:**
 - University of Information Technology (UIT), VNU-HCM
